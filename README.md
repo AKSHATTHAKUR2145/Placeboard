@@ -1,8 +1,8 @@
 # PlaceBoard – Placement Poster Studio
 
-\<p align="center">   \<strong>From student data to placement-ready posters in minutes.\</strong> \</p>
+<p align="center">   <strong>From student data to placement-ready posters in minutes.</strong> </p>
 
-\<p align="center">   A smart, Canva-inspired poster creation and placement management platform built for the Placement Cell of IIPS, Devi Ahilya Vishwavidyalaya (DAVV), Indore. \</p>
+<p align="center">   A smart, Canva-inspired poster creation and placement management platform built for the Placement Cell of IIPS, Devi Ahilya Vishwavidyalaya (DAVV), Indore. </p>
 
 ---
 
